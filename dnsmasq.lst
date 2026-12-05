@@ -118,6 +118,7 @@ nftset=/carrefouruae.com/4#inet#fw4#vpn_domains
 nftset=/cats.com/4#inet#fw4#vpn_domains
 nftset=/cbilling.eu/4#inet#fw4#vpn_domains
 nftset=/cbilling.vip/4#inet#fw4#vpn_domains
+nftset=/cdn.adsninja.ca/4#inet#fw4#vpn_domains
 nftset=/cdninstagram.com/4#inet#fw4#vpn_domains
 nftset=/cdn-telegram.org/4#inet#fw4#vpn_domains
 nftset=/cdn.web-platform.io/4#inet#fw4#vpn_domains
