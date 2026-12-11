@@ -484,6 +484,7 @@ nftset=/locals.md/4#inet#fw4#vpn_domains
 nftset=/log.cookieyes.com/4#inet#fw4#vpn_domains
 nftset=/lolz.guru/4#inet#fw4#vpn_domains
 nftset=/lookerstudio.google.com/4#inet#fw4#vpn_domains
+nftset=/losst.ru/4#inet#fw4#vpn_domains
 nftset=/lostfilm.download/4#inet#fw4#vpn_domains
 nftset=/lostfilmtv2.site/4#inet#fw4#vpn_domains
 nftset=/lostfilm.tv/4#inet#fw4#vpn_domains
